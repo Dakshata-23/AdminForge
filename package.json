@@ -1,0 +1,17 @@
+{
+  "name": "adminforge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Enterprise-grade reusable React component library for admin dashboards and internal tools.",
+  "packageManager": "pnpm@9.0.0",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "pnpm --filter @adminforge/ui build",
+    "dev": "pnpm --filter @adminforge/ui dev",
+    "storybook": "pnpm --filter @adminforge/ui storybook",
+    "build-storybook": "pnpm --filter @adminforge/ui build-storybook",
+    "typecheck": "pnpm --filter @adminforge/ui typecheck"
+  }
+}

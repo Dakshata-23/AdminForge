@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --af-background: 210 17% 98%;
+    --af-foreground: 222 30% 11%;
+    --af-card: 0 0% 100%;
+    --af-muted: 214 32% 91%;
+    --af-border: 214 25% 84%;
+    --af-primary: 217 91% 60%;
+    --af-danger: 0 72% 51%;
+    --af-success: 142 71% 45%;
+    --af-warning: 38 92% 50%;
+    --af-info: 199 89% 48%;
+    --af-radius-sm: 0.375rem;
+    --af-radius-md: 0.5rem;
+    --af-radius-lg: 0.75rem;
+  }
+
+  [data-theme="dark"] {
+    --af-background: 222 29% 9%;
+    --af-foreground: 210 20% 96%;
+    --af-card: 223 23% 15%;
+    --af-muted: 223 20% 22%;
+    --af-border: 223 14% 27%;
+    --af-primary: 221 83% 61%;
+    --af-danger: 0 72% 56%;
+    --af-success: 142 69% 49%;
+    --af-warning: 38 92% 56%;
+    --af-info: 199 89% 55%;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
+  }
+}
